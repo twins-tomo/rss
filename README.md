@@ -27,3 +27,18 @@ GitHub Pages で配信し、GitHub Actions が1時間に1回自動更新する�
 - フィードは最新 54 件（3ページ分、約10日分）。10日以上更新が空くと、その間の記事がフィードに入らない場合がある。生成方法は `generate_rss.py` を参照
 - リポジトリは Public が必要（無料プランの GitHub Pages の制約）
 - フィードの中身は公式サイトで公開されているニュースのタイトルとリンクのみ
+
+---
+
+# TMNETWORK ニュース RSS
+
+TMNETWORK Official（https://fanksintelligence.com/news）の非公式 RSS フィード。
+同じリポジトリで配信し、GitHub Actions が1時間に1回自動更新する。
+
+フィード URL: https://twins-tomo.github.io/rss/tmnetwork_news.xml
+
+## メモ
+- 更新スケジュール: 1時間に1回（毎時27分ごろ、Actions の仕様で遅れる場合がある）。新着が無ければコミットは作られない
+- フィードは最新 60 件。生成方法は `generate_tmnetwork_rss.py` を参照（サイトマップから記事 URL を集め、タイトルと公開日時は各記事ページの埋め込みデータから取得。前回フィードに載っている記事は詳細ページを取り直さない）
+- 動作確認したいときは Actions タブから「Update TMNETWORK News Feed」を Run workflow で手動実行できる
+- フィードの中身は公式サイトで公開されているニュースのタイトルとリンクのみ
